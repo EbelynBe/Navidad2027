@@ -1,0 +1,236 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #174c3c, #061c18);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.contenedor {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+.etiqueta {
+    color: #f5d77a;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    color: #f9d879;
+    text-shadow: 0 0 20px #d9a62e;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #fff1c4;
+    font-size: clamp(20px, 4vw, 30px);
+}
+
+.arbol {
+    font-size: 110px;
+    margin: 20px;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.mensaje {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #f5f0df;
+}
+
+.separador {
+    color: #f5d77a;
+    font-size: 30px;
+    margin: 30px;
+}
+
+h3 {
+    color: #f9d879;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.contador {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tiempo {
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid #d6b45c;
+    border-radius: 15px;
+    padding: 20px 15px;
+    min-width: 110px;
+    box-shadow: 0 0 15px rgba(255, 215, 100, 0.15);
+}
+
+.tiempo span {
+    display: block;
+    font-size: 42px;
+    font-weight: bold;
+    color: #f9d879;
+}
+
+.tiempo small {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.firma {
+    margin-top: 55px;
+}
+
+.firma p {
+    color: #f9d879;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.firma h2 {
+    font-size: 30px;
+    margin: 8px;
+    color: #f9d879;
+}
+
+.firma span {
+    font-size: 25px;
+    color: white;
+}
+
+.deseo {
+    margin: 25px auto;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+button {
+    background: linear-gradient(135deg, #f5d77a, #b78b2d);
+    color: #17372c;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 15px;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #f5d77a;
+}
+
+footer {
+    color: #c7c7b5;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+/* Luces decorativas */
+
+.luces {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: repeating-linear-gradient(
+        90deg,
+        #ff4040 0 15px,
+        transparent 15px 35px,
+        #f9d879 35px 50px,
+        transparent 50px 70px,
+        #55e69a 70px 85px,
+        transparent 85px 105px
+    );
+    box-shadow: 0 0 15px #f9d879;
+    animation: brillar 1s infinite alternate;
+    z-index: 3;
+}
+
+@keyframes brillar {
+    from { opacity: 0.5; }
+    to { opacity: 1; }
+}
+
+/* Nieve */
+
+.nieve {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.copo {
+    position: absolute;
+    top: -20px;
+    color: white;
+    animation: caer linear infinite;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Fuegos artificiales */
+
+#fuegos {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 4;
+}
+
+@media (max-width: 500px) {
+    .contenedor {
+        padding: 45px 12px;
+    }
+
+    .tiempo {
+        min-width: 72px;
+        padding: 14px 8px;
+    }
+
+    .tiempo span {
+        font-size: 30px;
+    }
+
+    .mensaje {
+        font-size: 16px;
+    }
+}

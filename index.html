@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz Navidad y Año Nuevo 2027</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- LUCES Y NIEVE -->
+    <div class="luces"></div>
+    <div class="nieve" id="nieve"></div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <div class="etiqueta">
+            ✨ UNA ÉPOCA PARA COMPARTIR ✨
+        </div>
+
+        <h1>¡Feliz Navidad!</h1>
+
+        <h2>Y un Próspero Año Nuevo 2027</h2>
+
+        <div class="arbol">🎄</div>
+
+        <p class="mensaje">
+            Que esta Navidad esté llena de amor,
+            alegría y unión familiar.
+
+            <br><br>
+
+            Que el nuevo año llegue cargado de salud,
+            prosperidad, sueños cumplidos y muchas bendiciones.
+        </p>
+
+        <div class="separador">✦ ✧ ✦</div>
+
+        <h3>Cuenta regresiva para el Año Nuevo</h3>
+
+        <!-- CONTADOR -->
+        <div class="contador">
+
+            <div class="tiempo">
+                <span id="dias">00</span>
+                <small>DÍAS</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="horas">00</span>
+                <small>HORAS</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="minutos">00</span>
+                <small>MINUTOS</small>
+            </div>
+
+            <div class="tiempo">
+                <span id="segundos">00</span>
+                <small>SEGUNDOS</small>
+            </div>
+
+        </div>
+
+        <!-- FIRMA -->
+        <div class="firma">
+
+            <p>Con mucho cariño,</p>
+
+            <h2>Etelvina Bermúdez</h2>
+
+            <span>&</span>
+
+            <h2>Manuel Buitrago</h2>
+
+        </div>
+
+        <p class="deseo">
+            ❤️ ¡Les deseamos una Navidad maravillosa
+            y un año nuevo lleno de felicidad! ❤️
+        </p>
+
+        <!-- BOTÓN DE MÚSICA -->
+        <button id="botonMusica" onclick="controlarMusica()">
+            🎵 Activar música
+        </button>
+
+        <!-- MÚSICA -->
+        <audio id="musica" autoplay loop preload="auto">
+            <source src="musica.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio.
+        </audio>
+
+        <footer>
+            Hecho con amor para celebrar estas fiestas ✨
+        </footer>
+
+    </main>
+
+    <!-- FUEGOS ARTIFICIALES -->
+    <canvas id="fuegos"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
